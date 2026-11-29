@@ -1,5 +1,4 @@
 {
-  "buildCommand": "npm run allure:generate",
   "outputDirectory": "allure-report",
   "cleanUrls": true
 }

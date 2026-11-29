@@ -1,6 +1,5 @@
 node_modules/
 test-results/
 playwright-report/
-allure-results/
 playwright/.auth/
 .env
