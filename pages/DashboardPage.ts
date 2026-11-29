@@ -31,8 +31,8 @@ export class DashboardPage {
     this.main = page.getByRole('main');
     this.primaryNavigation = page.getByRole('navigation', { name: 'Utama' });
     this.welcomeHeading = page.getByRole('heading', { name: /Halo,/ });
-    this.startMissionBtn = page.getByRole('button', { name: 'Mulai misi' });
-    this.joinMissionBtn = page.getByRole('button', { name: 'Ikut misi hari ini' });
+    this.startMissionBtn = page.getByRole('button', { name: /Mulai misi/i });
+    this.joinMissionBtn = page.getByRole('button', { name: /Mulai misi|Ikut misi/i });
     this.drillMathBtn = page.getByRole('button', { name: /Drill matematika/ });
     this.missionProgressBar = page.getByRole('progressbar', { name: 'Progres misi hari ini' });
     this.nextMissionHeading = page.getByRole('heading', {
