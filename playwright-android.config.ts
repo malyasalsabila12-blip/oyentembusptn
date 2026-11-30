@@ -1,0 +1,1 @@
+import { defineConfig } from '@playwright/test'; export default defineConfig({ testDir: './tests/e2e/mobile', testMatch: '**/*.spec.ts', reporter: [['allure-playwright', { outputFolder: 'allure-results', suiteTitle: false }]] });

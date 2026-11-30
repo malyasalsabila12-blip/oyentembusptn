@@ -18,12 +18,16 @@ export default defineConfig({
   },
   reporter: [
     ['html'],
-    ['allure-playwright', { outputFolder: 'allure-results' }],
+    ['allure-playwright', { 
+      outputFolder: 'allure-results',
+      suiteTitle: false,
+    }],
   ],
   use: {
     baseURL: process.env.BASE_URL || 'https://oyentembusptn.vercel.app',
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
+    video: 'on',
   },
   projects: [
     {
@@ -39,16 +43,11 @@ export default defineConfig({
       dependencies: ['setup'],
     },
     {
-      name: 'Mobile App (realme 5 Pro)',
+      name: 'Realme 5 Pro',
       use: {
-        ...devices['Pixel 5'],
-        viewport: { width: 393, height: 851 },
-        deviceScaleFactor: 2.75,
-        isMobile: true,
-        hasTouch: true,
-        userAgent:
-          'Mozilla/5.0 (Linux; Android 11; RMX1971 Build/RKQ1.200903.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120.0.0.0 Mobile Safari/537.36 (ai.oyentembusptn.app)',
+        ...devices['Pixel 5'], // Base mobile emulation
         storageState: STORAGE_STATE,
+        viewport: { width: 412, height: 915 }, // Realme 5 Pro physical/css ratio
       },
       dependencies: ['setup'],
     },
