@@ -1,0 +1,1 @@
+Connected to model: sdk_gphone64_x86_64

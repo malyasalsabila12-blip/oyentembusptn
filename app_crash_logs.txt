@@ -1,0 +1,58 @@
+--------- beginning of main
+11-30 22:44:21.902 E/SurfaceSyncGroup( 1796): Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[NexusLauncherActivity]#82) as ready
+11-30 22:44:21.965 E/SurfaceSyncGroup( 1796): Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[NexusLauncherActivity]#83) as ready
+11-30 22:44:24.077 E/libbinder.IPCThreadState(  724): binder thread pool (31 threads) starved for 126 ms
+11-30 22:44:24.516 E/libbinder.IPCThreadState(  724): Binder transaction failure. id: 3544651, cmd: BR_DEAD_REPLY (29189), error: -22 (Invalid argument)
+11-30 22:44:24.606 E/libbinder.IPCThreadState( 1594): Binder transaction failure. id: 3545220, cmd: BR_DEAD_REPLY (29189), error: -22 (Invalid argument)
+11-30 22:44:24.615 D/AndroidRuntime( 6354): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+--------- beginning of system
+11-30 22:44:24.629 E/WindowOrganizerController(  724): Attempting to externally change a non-organized container: Task{1f7fd98 #64 type=standard A=10236:ai.oyentembusptn.app}={handlePackageUpdate:false,} playercount=2 taskorg=android.window.ITaskOrganizer$Stub$Proxy@84be5dc
+11-30 22:44:24.636 E/BpTransactionCompletedListener(  546): Failed to transact (-32)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): Dead object in unregisterCallback.
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): android.os.DeadObjectException
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.os.BinderProxy.transactNative(Native Method)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.os.BinderProxy.transact(BinderProxy.java:626)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.support.v4.media.session.IMediaSession$Stub$Proxy.unregisterCallbackListener(IMediaSession.java:727)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21.unregisterCallback(MediaControllerCompat.java:2047)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.support.v4.media.session.MediaControllerCompat.unregisterCallback(MediaControllerCompat.java:580)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at com.android.bluetooth.audio_util.PlayerSettingsManager.unregisterMediaControllerCallback(PlayerSettingsManager.java:301)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at com.android.bluetooth.audio_util.PlayerSettingsManager.activePlayerChanged(PlayerSettingsManager.java:98)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at com.android.bluetooth.audio_util.PlayerSettingsManager.$r8$lambda$UJ22etpj03tpCKnhTxY5zYJfDQI(PlayerSettingsManager.java:0)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at com.android.bluetooth.audio_util.PlayerSettingsManager$$ExternalSyntheticLambda0.onActivePlayerChanged(R8$$SyntheticClass:0)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at com.android.bluetooth.audio_util.MediaPlayerList.addMediaPlayer(MediaPlayerList.java:682)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at com.android.bluetooth.audio_util.MediaPlayerList.addMediaPlayer(MediaPlayerList.java:716)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at com.android.bluetooth.audio_util.MediaPlayerList$1.onActiveSessionsChanged(MediaPlayerList.java:974)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.media.session.MediaSessionManager$SessionsChangedWrapper.callOnActiveSessionsChangedListener(MediaSessionManager.java:1534)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.media.session.MediaSessionManager$SessionsChangedWrapper.-$$Nest$mcallOnActiveSessionsChangedListener(MediaSessionManager.java:0)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.media.session.MediaSessionManager$SessionsChangedWrapper$1.lambda$onActiveSessionsChanged$0(MediaSessionManager.java:1519)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.media.session.MediaSessionManager$SessionsChangedWrapper$1.$r8$lambda$v-zQmMXFQ9fkWva-bGATn7CMvwg(MediaSessionManager.java:0)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.media.session.MediaSessionManager$SessionsChangedWrapper$1$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.os.Handler.handleCallback(Handler.java:1095)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.os.Handler.dispatchMessage(Handler.java:125)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.os.Looper.loopOnce(Looper.java:296)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.os.Looper.loop(Looper.java:397)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at java.lang.reflect.Method.invoke(Native Method)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+11-30 22:44:24.695 E/MediaControllerCompat( 1594): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+11-30 22:44:24.772 I/AndroidRuntime( 6354): Using default boot image
+11-30 22:44:24.773 I/AndroidRuntime( 6354): Leaving lock profiling enabled
+11-30 22:44:25.961 E/ConsumerBase(  724): [ImageReader-864x1872f1m1-724-42] abandonLocked: ConsumerBase is abandoned!
+11-30 22:44:27.614 E/TaskPersister(  724): File error accessing recents directory (directory doesn't exist?).
+11-30 22:44:27.891 D/AndroidRuntime( 6354): Calling main entry com.android.commands.monkey.Monkey
+11-30 22:44:28.105 E/FeatureFlagsImplExport( 6354): android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+11-30 22:44:29.140 I/AndroidRuntime( 6354): VM exiting with result code 0.
+11-30 22:44:30.061 E/TransitionChain(  724): Can't collect into a chain with no transition
+11-30 22:44:32.478 E/TaskPersister(  724): File error accessing recents directory (directory doesn't exist?).
+11-30 22:44:40.097 E/AS.AudioDeviceBroker(  724): mCommunicationDeviceUpdateCount already 0 in MSG_L_SET_COMMUNICATION_DEVICE_FOR_CLIENT
+11-30 22:44:40.418 D/AndroidRuntime( 6540): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-30 22:44:40.432 I/AndroidRuntime( 6540): Using default boot image
+11-30 22:44:40.432 I/AndroidRuntime( 6540): Leaving lock profiling enabled
+11-30 22:44:43.234 D/AndroidRuntime( 6540): Calling main entry com.android.commands.uiautomator.Launcher
+11-30 22:44:43.328 E/FeatureFlagsImplExport( 6540): android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+11-30 22:44:46.818 D/AndroidRuntime( 6540): Shutting down VM
+11-30 22:44:48.219 E/GFXSTREAM( 6424): [egl.cpp(2130)] eglQueryContext 32c0  EGL_BAD_ATTRIBUTE
+11-30 22:44:48.220 E/GFXSTREAM( 6424): [egl.cpp(2131)] tid 6424: error 0x3004 (EGL_BAD_ATTRIBUTE)
+11-30 22:44:48.276 E/entembusptn.app( 6424): [SurfaceTexture-0-6424-0] updateTexImage: LegacySurfaceTexture is not attached!
+11-30 22:44:48.341 E/entembusptn.app( 6424): [SurfaceTexture-0-6424-0] updateTexImage: LegacySurfaceTexture is not attached!
