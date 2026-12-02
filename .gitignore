@@ -3,12 +3,5 @@ test-results/
 playwright-report/
 playwright/.auth/
 .env
-allure-results/
-allure-report/
-*.png
-*.xml
-*.txt
-*.webm
-*.md
 !README.md
 !test-report-summary.md
