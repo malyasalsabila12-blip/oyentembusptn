@@ -1,0 +1,462 @@
+Activity Resolver Table:
+  Schemes:
+      exp+oyentembusptn:
+        acd046b ai.oyentembusptn.app/.MainActivity filter 8514461
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "oyen"
+          Scheme: "exp+oyentembusptn"
+      oyen:
+        acd046b ai.oyentembusptn.app/.MainActivity filter 8514461
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "oyen"
+          Scheme: "exp+oyentembusptn"
+
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        acd046b ai.oyentembusptn.app/.MainActivity filter 665abc8
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      android.intent.action.QUICKBOOT_POWERON:
+        175db86 ai.oyentembusptn.app/expo.modules.notifications.service.NotificationsService filter 7b57c47
+          Action: "expo.modules.notifications.NOTIFICATION_EVENT"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.REBOOT"
+          Action: "android.intent.action.QUICKBOOT_POWERON"
+          Action: "com.htc.intent.action.QUICKBOOT_POWERON"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+          mPriority=-1, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+      com.htc.intent.action.QUICKBOOT_POWERON:
+        175db86 ai.oyentembusptn.app/expo.modules.notifications.service.NotificationsService filter 7b57c47
+          Action: "expo.modules.notifications.NOTIFICATION_EVENT"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.REBOOT"
+          Action: "android.intent.action.QUICKBOOT_POWERON"
+          Action: "com.htc.intent.action.QUICKBOOT_POWERON"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+          mPriority=-1, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        4842be0 ai.oyentembusptn.app/androidx.profileinstaller.ProfileInstallReceiver filter 50fad3f
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      expo.modules.notifications.NOTIFICATION_EVENT:
+        175db86 ai.oyentembusptn.app/expo.modules.notifications.service.NotificationsService filter 7b57c47
+          Action: "expo.modules.notifications.NOTIFICATION_EVENT"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.REBOOT"
+          Action: "android.intent.action.QUICKBOOT_POWERON"
+          Action: "com.htc.intent.action.QUICKBOOT_POWERON"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+          mPriority=-1, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+      com.amazon.inapp.purchasing.NOTIFY:
+        442a12 ai.oyentembusptn.app/com.amazon.device.iap.ResponseReceiver filter dc395e3
+          Action: "com.amazon.inapp.purchasing.NOTIFY"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        4842be0 ai.oyentembusptn.app/androidx.profileinstaller.ProfileInstallReceiver filter e51e99
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      com.google.android.c2dm.intent.RECEIVE:
+        a0dbc74 ai.oyentembusptn.app/com.google.firebase.iid.FirebaseInstanceIdReceiver filter cfcc59d
+          Action: "com.google.android.c2dm.intent.RECEIVE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        4842be0 ai.oyentembusptn.app/androidx.profileinstaller.ProfileInstallReceiver filter 436d55e
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        4842be0 ai.oyentembusptn.app/androidx.profileinstaller.ProfileInstallReceiver filter c30260c
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+      android.intent.action.BOOT_COMPLETED:
+        175db86 ai.oyentembusptn.app/expo.modules.notifications.service.NotificationsService filter 7b57c47
+          Action: "expo.modules.notifications.NOTIFICATION_EVENT"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.REBOOT"
+          Action: "android.intent.action.QUICKBOOT_POWERON"
+          Action: "com.htc.intent.action.QUICKBOOT_POWERON"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+          mPriority=-1, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+      android.intent.action.MY_PACKAGE_REPLACED:
+        175db86 ai.oyentembusptn.app/expo.modules.notifications.service.NotificationsService filter 7b57c47
+          Action: "expo.modules.notifications.NOTIFICATION_EVENT"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.REBOOT"
+          Action: "android.intent.action.QUICKBOOT_POWERON"
+          Action: "com.htc.intent.action.QUICKBOOT_POWERON"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+          mPriority=-1, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+      android.intent.action.REBOOT:
+        175db86 ai.oyentembusptn.app/expo.modules.notifications.service.NotificationsService filter 7b57c47
+          Action: "expo.modules.notifications.NOTIFICATION_EVENT"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.REBOOT"
+          Action: "android.intent.action.QUICKBOOT_POWERON"
+          Action: "com.htc.intent.action.QUICKBOOT_POWERON"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+          mPriority=-1, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+
+Service Resolver Table:
+  Non-Data Actions:
+      androidx.media3.session.MediaSessionService:
+        5600b55 ai.oyentembusptn.app/expo.modules.audio.service.AudioControlsService filter 616e96a
+          Action: "androidx.media3.session.MediaSessionService"
+      com.google.firebase.MESSAGING_EVENT:
+        4dbde5b ai.oyentembusptn.app/expo.modules.notifications.service.ExpoFirebaseMessagingService filter 4bf96f8
+          Action: "com.google.firebase.MESSAGING_EVENT"
+          mPriority=-1, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+        16307d1 ai.oyentembusptn.app/com.google.firebase.messaging.FirebaseMessagingService filter 323236
+          Action: "com.google.firebase.MESSAGING_EVENT"
+          mPriority=-500, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+
+Permissions:
+  Permission [ai.oyentembusptn.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (c700537):
+    sourcePackage=ai.oyentembusptn.app
+    uid=10769 gids=null type=0 prot=signature
+    perm=Permission{df107b5 ai.oyentembusptn.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+
+Registered ContentProviders:
+  ai.oyentembusptn.app/androidx.startup.InitializationProvider:
+    Provider{af79e4a ai.oyentembusptn.app/androidx.startup.InitializationProvider}
+  ai.oyentembusptn.app/expo.modules.filesystem.FileSystemFileProvider:
+    Provider{4e521bb ai.oyentembusptn.app/expo.modules.filesystem.FileSystemFileProvider}
+  ai.oyentembusptn.app/com.google.firebase.provider.FirebaseInitProvider:
+    Provider{77886d8 ai.oyentembusptn.app/com.google.firebase.provider.FirebaseInitProvider}
+
+ContentProvider Authorities:
+  [ai.oyentembusptn.app.FileSystemFileProvider]:
+    Provider{4e521bb ai.oyentembusptn.app/expo.modules.filesystem.FileSystemFileProvider}
+      applicationInfo=ApplicationInfo{6c6c333 ai.oyentembusptn.app}
+  [ai.oyentembusptn.app.firebaseinitprovider]:
+    Provider{77886d8 ai.oyentembusptn.app/com.google.firebase.provider.FirebaseInitProvider}
+      applicationInfo=ApplicationInfo{e8cd6f0 ai.oyentembusptn.app}
+  [ai.oyentembusptn.app.androidx-startup]:
+    Provider{af79e4a ai.oyentembusptn.app/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{914d469 ai.oyentembusptn.app}
+
+Key Set Manager:
+  [ai.oyentembusptn.app]
+      Signing KeySets: 903
+
+Packages:
+  Package [ai.oyentembusptn.app] (808b979):
+    userId=10769
+    pkg=Package{95b3884 ai.oyentembusptn.app}
+    codePath=/data/app/~~Y_amulYCaGb5m8k4XhX7NQ==/ai.oyentembusptn.app-huaxBcSjESoAhp5aa0zgnw==
+    resourcePath=/data/app/~~Y_amulYCaGb5m8k4XhX7NQ==/ai.oyentembusptn.app-huaxBcSjESoAhp5aa0zgnw==
+    legacyNativeLibraryDir=/data/app/~~Y_amulYCaGb5m8k4XhX7NQ==/ai.oyentembusptn.app-huaxBcSjESoAhp5aa0zgnw==/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=7 minSdk=24 targetSdk=36
+    versionName=1.0.0
+    splits=[base]
+    apkSigningVersion=2
+    applicationInfo=ApplicationInfo{95b3884 ai.oyentembusptn.app}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    queriesIntents=[Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=https:///... }, Intent { act=android.intent.action.OPEN_DOCUMENT_TREE }, Intent { act=android.intent.action.VIEW dat=content://*/* typ=*/* }, Intent { act=android.support.customtabs.action.CustomTabsService }, Intent { act=com.android.vending.billing.InAppBillingService.BIND }, Intent { act=com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND }]
+    dataDir=/data/user/0/ai.oyentembusptn.app
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      androidx.window.extensions
+      androidx.window.sidecar
+    timeStamp=2026-12-23 11:51:52
+    firstInstallTime=2026-12-23 11:51:55
+    lastUpdateTime=2026-12-23 11:51:55
+    installerPackageName=pc
+    signatures=PackageSignatures{127786d version:2, signatures:[fdb5e27], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    declared permissions:
+      ai.oyentembusptn.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature, INSTALLED
+    requested permissions:
+      android.permission.FOREGROUND_SERVICE
+      android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+      android.permission.INTERNET
+      android.permission.MODIFY_AUDIO_SETTINGS
+      android.permission.READ_EXTERNAL_STORAGE: restricted=true
+      android.permission.RECORD_AUDIO
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.VIBRATE
+      android.permission.WRITE_EXTERNAL_STORAGE: restricted=true
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.POST_NOTIFICATIONS
+      android.permission.WAKE_LOCK
+      com.google.android.c2dm.permission.RECEIVE
+      com.android.vending.BILLING
+      ai.oyentembusptn.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+      com.sec.android.provider.badge.permission.READ
+      com.sec.android.provider.badge.permission.WRITE
+      com.htc.launcher.permission.READ_SETTINGS
+      com.htc.launcher.permission.UPDATE_SHORTCUT
+      com.sonyericsson.home.permission.BROADCAST_BADGE
+      com.sonymobile.home.permission.PROVIDER_INSERT_BADGE
+      com.anddoes.launcher.permission.UPDATE_COUNT
+      com.majeur.launcher.permission.UPDATE_BADGE
+      com.huawei.android.launcher.permission.CHANGE_BADGE
+      com.huawei.android.launcher.permission.READ_SETTINGS
+      com.huawei.android.launcher.permission.WRITE_SETTINGS
+      android.permission.READ_APP_BADGE
+      com.oppo.launcher.permission.READ_SETTINGS
+      com.oppo.launcher.permission.WRITE_SETTINGS
+      me.everything.badger.permission.BADGE_COUNT_READ
+      me.everything.badger.permission.BADGE_COUNT_WRITE
+    install permissions:
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE: granted=true
+      com.google.android.c2dm.permission.RECEIVE: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.INTERNET: granted=true
+      com.android.vending.BILLING: granted=true
+      ai.oyentembusptn.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      com.oppo.launcher.permission.READ_SETTINGS: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.WAKE_LOCK: granted=true
+    User 0: ceDataInode=5505793 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 ofs=0 instant=false virtual=false
+    overlay paths:
+      /my_heytap/overlay/GmsConfigOverlayCommon/GmsConfigOverlayCommon.apk
+      /my_heytap/overlay/GmsConfigOverlayComms/GmsConfigOverlayComms.apk
+      /my_heytap/overlay/GmsConfigOverlayGSA/GmsConfigOverlayGSA.apk
+      /system/product/overlay/GoogleExtServicesConfigOverlay.apk
+      /system/product/overlay/GooglePermissionControllerFrameworkOverlay.apk
+      /system/product/overlay/ModuleMetadataGoogleOverlay.apk
+      /system/product/overlay/FrameworksResCommon.apk
+      /system/product/overlay/FrameworksResCommonQva.apk
+      /vendor/overlay/FrameworksResTarget.apk
+      /my_product/overlay/framework_res_overlay_Network.holi.apk
+      /my_product/overlay/framework_res_overlay_ZERO_TOUCH.19691.apk
+      /my_product/overlay/android_framework_res_overlay.display.product.19691.apk
+      gids=[3003]
+      runtime permissions:
+        android.permission.READ_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.RECORD_AUDIO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+    User 999: ceDataInode=0 installed=false hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=true enabled=0 ofs=0 instant=false virtual=false
+      gids=[3003]
+      runtime permissions:
+        android.permission.READ_EXTERNAL_STORAGE: granted=false, flags=[ APPLY_RESTRICTION]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=false, flags=[ APPLY_RESTRICTION]
+
+Queries:
+  system apps queryable: false
+  queries via package name:
+  queries via intent:
+    com.oppo.quicksearchbox:
+      ai.oyentembusptn.app
+    com.heytap.usercenter:
+      ai.oyentembusptn.app
+    com.nearme.atlas:
+      ai.oyentembusptn.app
+    com.heytap.market:
+      ai.oyentembusptn.app
+    com.heytap.themestore:
+      ai.oyentembusptn.app
+    com.glance.internet:
+      ai.oyentembusptn.app
+    com.heytap.cloud:
+      ai.oyentembusptn.app
+    com.snowcorp.epik:
+      ai.oyentembusptn.app
+    com.gojek.gopay:
+      ai.oyentembusptn.app
+    com.realme.link:
+      ai.oyentembusptn.app
+    com.openai.chatgpt:
+      ai.oyentembusptn.app
+    app.bpjs.mobile:
+      ai.oyentembusptn.app
+    com.escooterapp:
+      ai.oyentembusptn.app
+    com.pure.indosat.care:
+      ai.oyentembusptn.app
+    com.apps.MyXL:
+      ai.oyentembusptn.app
+    com.gojek.app:
+      ai.oyentembusptn.app
+    com.jago.digitalBanking:
+      ai.oyentembusptn.app
+    us.zoom.videomeetings:
+      ai.oyentembusptn.app
+    com.whatsapp:
+      ai.oyentembusptn.app
+    com.intsig.camscanner:
+      ai.oyentembusptn.app
+    jp.naver.line.android:
+      ai.oyentembusptn.app
+    com.transjakmobile:
+      ai.oyentembusptn.app
+    com.duolingo:
+      ai.oyentembusptn.app
+    ai.oyentembusptn.app:
+      com.google.android.documentsui
+      com.android.htmlviewer
+      com.google.android.tag
+      com.google.android.setupwizard
+      com.google.android.googlequicksearchbox
+      com.android.chrome
+      com.google.android.apps.maps
+      com.google.android.calendar
+      com.google.android.gm
+      com.android.mms
+      com.android.contacts
+      com.coloros.video
+      com.heytap.music
+      com.coloros.filemanager
+      com.heytap.market
+      com.heytap.browser
+      com.google.android.apps.tachyon
+      com.google.android.apps.youtube.music
+      com.google.android.apps.docs
+      com.google.android.apps.photos
+      com.google.android.videos
+      com.snowcorp.epik
+      com.linkedin.android
+      com.openai.chatgpt
+      com.discord
+      cn.wps.moffice_eng
+      com.google.android.apps.docs.editors.docs
+      com.google.android.apps.docs.editors.sheets
+      us.zoom.videomeetings
+      com.xiaomi.hm.health
+      com.whatsapp
+      com.intsig.camscanner
+      org.telegram.messenger
+      com.microsoft.office.onenote
+      jp.naver.line.android
+      com.quora.android
+  queryable via interaction:
+    User 0:
+      [com.android.location.fused,com.wapi.wapicertmanage,com.coloros.healthservice,com.oplus.customize.coreapp,com.android.dynsystem,oplus,com.coloros.wirelesssettings,com.oplus.postmanservice,com.coloros.sau,com.coloros.deepthinker,com.android.providers.settings,com.coloros.exsystemservice,com.coloros.sauhelper,com.oppo.qualityprotect,com.android.inputdevices,com.qti.snapdragon.qdcm_ff,com.oplus.onetrace,android,com.heytap.appplatform,com.oppo.lfeh,com.heytap.mcs,com.oppo.tzupdate,com.oppo.atlas,com.coloros.safecenter,com.android.localtransport,com.android.wallpaperbackup,com.coloros.notificationmanager,com.coloros.oppoguardelf,com.oppo.oppopowermonitor,com.oplus.crashbox,com.coloros.athena,com.oppo.engineermode,com.daemon.shelper,com.android.settings,com.oppo.engineermode.network,com.android.server.telecom,com.android.keychain,com.coloros.simsettings,com.oppo.engineermode.camera,com.coloros.wifibackuprestore,com.dsi.ant.server,com.tencent.soter.soterserver,com.coloros.securitypermission,com.coloros.logkit]:
+        ai.oyentembusptn.app
+      [com.google.android.gms,com.google.android.gsf]:
+        ai.oyentembusptn.app
+      com.android.vending:
+        ai.oyentembusptn.app
+      com.google.android.webview:
+        ai.oyentembusptn.app
+      com.google.android.inputmethod.latin:
+        ai.oyentembusptn.app
+      ai.oyentembusptn.app:
+        [com.android.location.fused,com.wapi.wapicertmanage,com.coloros.healthservice,com.oplus.customize.coreapp,com.android.dynsystem,oplus,com.coloros.wirelesssettings,com.oplus.postmanservice,com.coloros.sau,com.coloros.deepthinker,com.android.providers.settings,com.coloros.exsystemservice,com.coloros.sauhelper,com.oppo.qualityprotect,com.android.inputdevices,com.qti.snapdragon.qdcm_ff,com.oplus.onetrace,android,com.heytap.appplatform,com.oppo.lfeh,com.heytap.mcs,com.oppo.tzupdate,com.oppo.atlas,com.coloros.safecenter,com.android.localtransport,com.android.wallpaperbackup,com.coloros.notificationmanager,com.coloros.oppoguardelf,com.oppo.oppopowermonitor,com.oplus.crashbox,com.coloros.athena,com.oppo.engineermode,com.daemon.shelper,com.android.settings,com.oppo.engineermode.network,com.android.server.telecom,com.android.keychain,com.coloros.simsettings,com.oppo.engineermode.camera,com.coloros.wifibackuprestore,com.dsi.ant.server,com.tencent.soter.soterserver,com.coloros.securitypermission,com.coloros.logkit]
+        com.google.android.webview
+    User 999:
+
+Package Changes:
+  Sequence number=308
+  User 0:
+    seq=47, package=com.google.android.partnersetup
+    seq=49, package=com.google.android.gms
+    seq=102, package=ai.oyentembusptn.app
+    seq=137, package=com.jago.digitalBanking
+    seq=162, package=com.google.android.ext.services
+    seq=185, package=com.coloros.weather2
+    seq=292, package=com.google.android.apps.docs
+    seq=295, package=com.android.shell
+    seq=305, package=com.facebook.appmanager
+    seq=307, package=com.apps.MyXL
+  User 999:
+    seq=56, package=com.google.android.gms
+    seq=62, package=com.facebook.services
+    seq=66, package=com.facebook.appmanager
+    seq=303, package=com.google.android.ext.services
+
+
+Dexopt state:
+  [ai.oyentembusptn.app]
+    path: /data/app/~~Y_amulYCaGb5m8k4XhX7NQ==/ai.oyentembusptn.app-huaxBcSjESoAhp5aa0zgnw==/base.apk
+      arm64: [status=speed-profile] [reason=install]
+
+
+Compiler stats:
+  [ai.oyentembusptn.app]
+     base.apk - 4000
+
+APEX session state:
+  Session ID: 2122077304
+    State: SUCCESS
+  Session ID: 1414472815
+    State: SUCCESS
+  Session ID: 1051918446
+    State: SUCCESS
+  Session ID: 1638954748
+    State: SUCCESS
+  Session ID: 1327553854
+    State: SUCCESS
+  Session ID: 1858802948
+    State: SUCCESS
+  Session ID: 2040525464
+    State: SUCCESS
+  Session ID: 857401304
+    State: SUCCESS
+  Session ID: 924294342
+    State: SUCCESS
+  Session ID: 993645721
+    State: SUCCESS
+  Session ID: 1600958490
+    State: SUCCESS
+  Session ID: 1382226939
+    State: SUCCESS
+  Session ID: 623390894
+    State: SUCCESS
+  Session ID: 50323944
+    State: SUCCESS
+  Session ID: 867727012
+    State: SUCCESS
+  Session ID: 1366475065
+    State: SUCCESS
+  Session ID: 1590230290
+    State: SUCCESS
+  Session ID: 619501388
+    State: SUCCESS
+  Session ID: 1617887129
+    State: SUCCESS
+  Session ID: 275254687
+    State: SUCCESS
+  Session ID: 911450104
+    State: SUCCESS
+  Session ID: 650363816
+    State: SUCCESS
+  Session ID: 976011921
+    State: SUCCESS
+  Session ID: 2104146583
+    State: SUCCESS
+  Session ID: 512566571
+    State: SUCCESS
+  Session ID: 2126111703
+    State: SUCCESS
+  Session ID: 286852400
+    State: SUCCESS
+  Session ID: 1802480239
+    State: VERIFIED
+  Session ID: 854270786
+    State: SUCCESS
+  Session ID: 729709266
+    State: SUCCESS
+  Session ID: 217630118
+    State: SUCCESS
+  Session ID: 1072559881
+    State: SUCCESS
+  Session ID: 1472990097
+    State: SUCCESS
+  Session ID: 987516547
+    State: SUCCESS
+  Session ID: 339058808
+    State: SUCCESS
+
+Active APEX packages:
+
+
+Inactive APEX packages:
+
+
+Factory APEX packages:
+
+

@@ -1,0 +1,44 @@
+--------- beginning of main
+12-01 06:20:57.948 D/AndroidRuntime( 8564): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 06:20:58.047 I/AndroidRuntime( 8564): Using default boot image
+12-01 06:20:58.048 I/AndroidRuntime( 8564): Leaving lock profiling enabled
+12-01 06:20:58.115 E/libbinder.IPCThreadState(  724): binder thread pool (31 threads) starved for 291 ms
+--------- beginning of system
+12-01 06:20:58.356 E/TaskPersister(  724): File error accessing recents directory (directory doesn't exist?).
+12-01 06:21:01.122 D/AndroidRuntime( 8564): Calling main entry com.android.commands.monkey.Monkey
+12-01 06:21:01.353 E/FeatureFlagsImplExport( 8564): android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+12-01 06:21:01.388 E/libbinder.IPCThreadState(  724): Binder transaction failure. id: 6771586, cmd: BR_DEAD_REPLY (29189), error: -22 (Invalid argument)
+12-01 06:21:01.525 E/BpTransactionCompletedListener(  546): Failed to transact (-32)
+12-01 06:21:01.529 E/WindowOrganizerController(  724): Attempting to externally change a non-organized container: Task{62d90b6 #133 type=standard A=10236:ai.oyentembusptn.app}={handlePackageUpdate:false,} playercount=2 taskorg=android.window.ITaskOrganizer$Stub$Proxy@84be5dc
+12-01 06:21:02.094 E/SurfaceSyncGroup( 3598): Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[ChromeTabbedActivity]#36) as ready
+12-01 06:21:02.098 E/SurfaceSyncGroup( 3598): Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[ChromeTabbedActivity]#37) as ready
+12-01 06:21:02.101 E/SurfaceSyncGroup( 3598): Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(SurfaceView[com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity]#35) as ready
+12-01 06:21:03.562 I/AndroidRuntime( 8564): VM exiting with result code 0.
+12-01 06:21:03.866 E/ConsumerBase(  724): [ImageReader-864x1872f1m1-724-105] abandonLocked: ConsumerBase is abandoned!
+12-01 06:21:04.785 E/TransitionChain(  724): Mismatch between current collecting (TransitionRecord{f278da3 id=760 type=CHANGE flags=0x0 parallelCollectType=NONE recentsDisplayId=-1 c=[
+12-01 06:21:04.785 E/TransitionChain(  724):    ChangeInfo{1d8db8a container=WindowedMagnification:0:31@12103105 flags=0x0}
+12-01 06:21:04.785 E/TransitionChain(  724):    ChangeInfo{2f5b5fb container=Display{#0 state=ON size=1080x2340 ROTATION_0} flags=0x0}
+12-01 06:21:04.785 E/TransitionChain(  724):    ChangeInfo{b332618 container=AppZoomOut:2:14@51197621 flags=0x0}
+12-01 06:21:04.785 E/TransitionChain(  724):    ChangeInfo{8f2b871 container=DefaultTaskDisplayArea@111642929 flags=0x0}
+12-01 06:21:04.785 E/TransitionChain(  724): ]
+12-01 06:21:04.785 E/TransitionChain(  724): }) and chain (TransitionRecord{f278da3 id=760 type=CHANGE flags=0x0 parallelCollectType=NONE recentsDisplayId=-1 c=[
+12-01 06:21:04.785 E/TransitionChain(  724):    ChangeInfo{1d8db8a container=WindowedMagnification:0:31@12103105 flags=0x0}
+12-01 06:21:04.785 E/TransitionChain(  724):    ChangeInfo{2f5b5fb container=Display{#0 state=ON size=1080x2340 ROTATION_0} flags=0x0}
+12-01 06:21:04.785 E/TransitionChain(  724):    ChangeInfo{b332618 container=AppZoomOut:2:14@51197621 flags=0x0}
+12-01 06:21:04.785 E/TransitionChain(  724):    ChangeInfo{8f2b871 container=DefaultTaskDisplayArea@111642929 flags=0x0}
+12-01 06:21:04.785 E/TransitionChain(  724): ]
+12-01 06:21:04.785 E/TransitionChain(  724): })
+12-01 06:21:05.374 E/cr_CompositorSurfaceMgr( 3598): surfaceDestroyed format : 4
+12-01 06:21:05.491 E/TaskPersister(  724): File error accessing recents directory (directory doesn't exist?).
+12-01 06:21:05.982 E/ConsumerBase(  724): [ImageReader-864x1872f1m1-724-106] abandonLocked: ConsumerBase is abandoned!
+12-01 06:21:11.567 E/AS.AudioDeviceBroker(  724): mCommunicationDeviceUpdateCount already 0 in MSG_L_SET_COMMUNICATION_DEVICE_FOR_CLIENT
+12-01 06:21:13.989 D/AndroidRuntime( 8806): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 06:21:14.002 I/AndroidRuntime( 8806): Using default boot image
+12-01 06:21:14.002 I/AndroidRuntime( 8806): Leaving lock profiling enabled
+12-01 06:21:14.554 D/AndroidRuntime( 8806): Calling main entry com.android.commands.uiautomator.Launcher
+12-01 06:21:14.613 E/FeatureFlagsImplExport( 8806): android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+12-01 06:21:15.473 E/GFXSTREAM( 8632): [egl.cpp(2130)] eglQueryContext 32c0  EGL_BAD_ATTRIBUTE
+12-01 06:21:15.473 E/GFXSTREAM( 8632): [egl.cpp(2131)] tid 8632: error 0x3004 (EGL_BAD_ATTRIBUTE)
+12-01 06:21:15.504 E/entembusptn.app( 8632): [SurfaceTexture-0-8632-0] updateTexImage: LegacySurfaceTexture is not attached!
+12-01 06:21:15.570 E/entembusptn.app( 8632): [SurfaceTexture-0-8632-0] updateTexImage: LegacySurfaceTexture is not attached!
+12-01 06:21:24.790 D/AndroidRuntime( 8806): Shutting down VM
